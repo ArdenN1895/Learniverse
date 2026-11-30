@@ -1,0 +1,56 @@
+nav {
+  padding-left: 900px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #f3f4f6;
+  color: #3b82f6;
+}
+
+body.dark-mode nav a {
+  color: #f3f4f6;
+}
+
+body.dark-mode nav a:hover {
+  background-color: #2d3748;
+  color: #60a5fa;
+}
+
+/* Remove the old profile menu styles since we don't need them anymore */
+.profile-menu,
+.profile-btn,
+.dropdown-container,
+.dropdown-menu,
+.dropdown-item {
+  display: none;
+}
+
+.profile-icon {
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1f2937; /* Dark color for light mode */
+  transition: color 0.3s ease;
+}
+
+/* Dark mode styles for profile icon */
+body.dark-mode .profile-icon {
+  color: #ffffff; /* White color for dark mode */
+}
+.home{
+  text-decoration: none;
+}
